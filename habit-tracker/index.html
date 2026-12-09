@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Habit Tracker</h1>
+        <p class="subtitle">Build better habits, one day at a time.</p>
+
+        <div class="summary">
+            <h2 id="progress">0 / 0</h2>
+            <p>Habits completed today</p>
+        </div>
+
+        <form id="habitForm">
+            <input
+                type="text"
+                id="habitInput"
+                placeholder="Enter a new habit..."
+                required
+            >
+            <button type="submit">Add Habit</button>
+        </form>
+
+        <h2>Today's Habits</h2>
+        <div id="habitList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
